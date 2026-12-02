@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Соцреализм — Искусство 20 века — Читаем по-русски B2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg0:#240b4d; --bg1:#3b1276; --bg2:#5b1e9e;
+  --mag:#f02fae; --mag2:#c1128f;
+  --amber:#ffb703; --orange:#fb8500;
+  --cyan:#25d5f2; --cyan2:#0e9cc0;
+  --blue:#4f7dff; --violet:#8b5cf6;
+  --teal:#14b8a6; --pink:#ff6bcb;
+  --red:#ff3b5c; --red2:#d90429;
+  --green:#22c55e; --green2:#15803d;
+  --paper:#fff9ef; --paper2:#ffefd2;
+  --ink:#251a52; --ink2:#5f5190;
+  --line:#e7dbf8; --text:#f6efff; --muted:#cbb8e8;
+  --navH:66px;
+  --disp:'Unbounded','Inter',sans-serif;
+  --serif:'Lora',Georgia,'Times New Roman',serif;
+  --ui:'Inter',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--ui); color:var(--text);
+  background:var(--bg0);
+  background-image:
+    radial-gradient(1100px 700px at 85% -10%, rgba(240,47,174,.32), transparent 60%),
+    radial-gradient(900px 650px at -10% 30%, rgba(79,125,255,.30), transparent 60%),
+    radial-gradient(1000px 800px at 60% 110%, rgba(255,183,3,.20), transparent 55%),
+    linear-gradient(165deg, var(--bg0), var(--bg1) 45%, var(--bg2) 100%);
+  min-height:100vh;
+}
+nav.top{
+  position:sticky; top:0; z-index:50;
+  height:var(--navH);
+  backdrop-filter:blur(14px);
+  background:rgba(36,11,77,.72);
+  border-bottom:1px solid rgba(240,47,174,.25);
+  display:flex; align-items:center; justify-content:space-between;
+  padding:0 28px;
+}
+nav.top .brand{
+  font-family:var(--disp); font-weight:800;
+  background:linear-gradient(90deg, var(--mag), var(--amber));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  font-size:18px; letter-spacing:.5px;
+}
+nav.top ul{list-style:none; display:flex; gap:6px}
+nav.top a{
+  color:var(--text); text-decoration:none;
+  padding:8px 14px; border-radius:10px;
+  font-weight:500; font-size:14px;
+  transition:.2s;
+}
+nav.top a:hover{background:rgba(240,47,174,.2)}
+nav.top a.active{background:var(--mag); color:#fff}
+
+header.hero{
+  padding:60px 28px 40px;
+  text-align:center;
+}
+header.hero .tag{
+  display:inline-block;
+  padding:6px 14px; border-radius:20px;
+  background:rgba(255,183,3,.15);
+  color:var(--amber);
+  font-size:13px; font-weight:600;
+  border:1px solid rgba(255,183,3,.3);
+  margin-bottom:18px;
+}
+header.hero h1{
+  font-family:var(--disp); font-weight:800;
+  font-size:clamp(32px, 5vw, 56px);
+  line-height:1.05;
+  margin-bottom:18px;
+}
+header.hero h1 .accent{
+  background:linear-gradient(90deg, var(--mag), var(--orange), var(--amber));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+header.hero p.lead{
+  max-width:760px; margin:0 auto;
+  color:var(--muted); font-size:16px; line-height:1.6;
+}
+header.hero .stats{
+  display:flex; gap:14px; justify-content:center; flex-wrap:wrap;
+  margin-top:26px;
+}
+header.hero .stat{
+  padding:10px 18px; border-radius:14px;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.1);
+  font-size:14px;
+}
+header.hero .stat b{color:var(--amber); font-family:var(--disp)}
+
+section{padding:40px 28px; max-width:1100px; margin:0 auto}
+section h2{
+  font-family:var(--disp); font-weight:700;
+  font-size:28px; margin-bottom:22px;
+  display:flex; align-items:center; gap:12px;
+}
+section h2 .num{
+  width:42px; height:42px; border-radius:12px;
+  background:linear-gradient(135deg, var(--mag), var(--orange));
+  display:flex; align-items:center; justify-content:center;
+  font-size:18px; font-weight:800;
+}
+
+/* Text card */
+.text-card{
+  background:linear-gradient(160deg, rgba(255,249,239,.97), rgba(255,239,210,.95));
+  color:var(--ink);
+  border-radius:24px;
+  padding:36px 40px;
+  box-shadow:0 20px 60px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.5);
+  font-family:var(--serif);
+  font-size:17px; line-height:1.75;
+}
+.text-card h3{
+  font-family:var(--disp); font-weight:700;
+  text-align:center; margin-bottom:20px;
+  color:var(--ink);
+}
+.text-card h4{
+  font-family:var(--disp); font-weight:600;
+  margin:22px 0 10px; color:var(--bg2);
+}
+.text-card p{margin-bottom:14px; text-indent:1.5em}
+.text-card .source{
+  font-style:italic; color:var(--ink2);
+  text-align:right; margin-top:18px; font-size:14px;
+}
+.text-card .b2{
+  color:var(--red2);
+  text-decoration:underline;
+  text-decoration-style:wavy;
+  text-decoration-thickness:2px;
+  text-underline-offset:3px;
+  cursor:pointer;
+  font-weight:600;
+  transition:.15s;
+}
+.text-card .b2:hover{color:var(--mag); background:rgba(240,47,174,.08); border-radius:3px}
+
+/* Vocab box */
+.vocab-box{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:18px;
+  padding:20px 24px;
+  margin:20px 0;
+}
+.vocab-box h4{
+  font-family:var(--disp); font-size:14px;
+  color:var(--amber); margin-bottom:12px;
+  text-transform:uppercase; letter-spacing:1px;
+}
+.vocab-box .row{
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:8px 20px; font-size:14px;
+}
+.vocab-box .row span{color:var(--muted)}
+.vocab-box .row b{color:var(--text); font-weight:500}
+
+/* Exercises */
+.ex{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:18px;
+  padding:24px;
+  margin-bottom:20px;
+}
+.ex h3{
+  font-family:var(--disp); font-weight:600;
+  font-size:18px; margin-bottom:6px;
+  color:var(--amber);
+}
+.ex .ex-num{
+  display:inline-block;
+  padding:3px 10px; border-radius:8px;
+  background:var(--mag); color:#fff;
+  font-size:12px; font-weight:700;
+  margin-right:8px;
+}
+.ex .desc{color:var(--muted); font-size:14px; margin-bottom:16px}
+.ex ol, .ex ul{margin:10px 0 14px 22px; color:var(--text); font-size:15px; line-height:1.6}
+.ex li{margin-bottom:8px}
+
+.q{
+  background:rgba(0,0,0,.2);
+  border-radius:12px;
+  padding:14px 18px;
+  margin-bottom:12px;
+}
+.q .qtext{font-weight:500; margin-bottom:10px}
+.q label{
+  display:block;
+  padding:8px 12px;
+  border-radius:8px;
+  margin-bottom:4px;
+  cursor:pointer;
+  font-size:14px;
+  transition:.15s;
+  border:1px solid transparent;
+}
+.q label:hover{background:rgba(255,255,255,.06)}
+.q input[type=radio], .q input[type=checkbox]{margin-right:8px}
+.q.correct label.right{background:rgba(34,197,94,.2); border-color:var(--green)}
+.q.wrong label.wrong-pick{background:rgba(255,59,92,.2); border-color:var(--red)}
+
+.btn{
+  display:inline-block;
+  padding:10px 20px; border-radius:10px;
+  background:linear-gradient(135deg, var(--mag), var(--orange));
+  color:#fff; border:none; cursor:pointer;
+  font-weight:600; font-size:14px;
+  transition:.2s;
+  font-family:var(--ui);
+}
+.btn:hover{transform:translateY(-2px); box-shadow:0 8px 20px rgba(240,47,174,.4)}
+.btn.ghost{background:transparent; border:1px solid var(--mag); color:var(--mag)}
+.btn.ghost:hover{background:rgba(240,47,174,.15)}
+
+textarea, input[type=text]{
+  width:100%; padding:12px 14px;
+  border-radius:10px;
+  background:rgba(0,0,0,.25);
+  border:1px solid rgba(255,255,255,.15);
+  color:var(--text); font-family:var(--ui);
+  font-size:14px; resize:vertical;
+  min-height:80px;
+}
+textarea:focus, input[type=text]:focus{outline:none; border-color:var(--mag)}
+
+.match{
+  display:grid; grid-template-columns:1fr 1fr; gap:12px;
+  margin:12px 0;
+}
+.match .col{
+  background:rgba(0,0,0,.2);
+  border-radius:12px; padding:14px;
+}
+.match .col h5{color:var(--amber); margin-bottom:10px; font-size:13px; text-transform:uppercase; letter-spacing:1px}
+.match select{
+  width:100%; padding:8px; margin-bottom:6px;
+  border-radius:8px; background:rgba(255,255,255,.08);
+  color:var(--text); border:1px solid rgba(255,255,255,.15);
+  font-size:14px;
+}
+
+.progress-bar{
+  height:8px; background:rgba(255,255,255,.1);
+  border-radius:4px; overflow:hidden; margin:14px 0;
+}
+.progress-bar .fill{
+  height:100%;
+  background:linear-gradient(90deg, var(--mag), var(--amber));
+  width:0%; transition:width .4s;
+}
+
+.stamp{
+  display:inline-block;
+  padding:14px 28px; border-radius:14px;
+  background:linear-gradient(135deg, var(--green), var(--teal));
+  color:#fff; font-family:var(--disp); font-weight:700;
+  font-size:18px; letter-spacing:2px;
+  box-shadow:0 10px 30px rgba(34,197,94,.4);
+  transform:rotate(-3deg);
+}
+
+footer{
+  text-align:center; padding:40px 28px;
+  color:var(--muted); font-size:13px;
+}
+
+@media(max-width:720px){
+  .text-card{padding:24px}
+  .match{grid-template-columns:1fr}
+  nav.top ul{gap:2px}
+  nav.top a{padding:6px 8px; font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="brand">🎨 СОЦРЕАЛИЗМ · B2</div>
+  <ul>
+    <li><a href="#text" class="active">Текст</a></li>
+    <li><a href="#vocab">Словарь B2</a></li>
+    <li><a href="#ex">Упражнения</a></li>
+    <li><a href="#final">Итог</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <span class="tag">ГЛАВА 3 · ИСКУССТВО 20 И 21 ВЕКА</span>
+  <h1>Социалистический <span class="accent">реализм</span></h1>
+  <p class="lead">
+    Как государство решало, что такое «хорошее» искусство? Почему известные художники уехали из России после 1917 года? И кто такие Дейнека, Решётников и Пименов?
+  </p>
+  <div class="stats">
+    <div class="stat"><b>~65</b> слов B2</div>
+    <div class="stat"><b>9</b> упражнений</div>
+    <div class="stat"><b>~8</b> минут чтения</div>
+  </div>
+</header>
+
+<!-- TEXT -->
+<section id="text">
+  <h2><span class="num">📖</span> Текст для чтения</h2>
+
+  <div class="text-card">
+    <h3>Социалистический реализм</h3>
+
+    <div class="vocab-box">
+      <h4>📚 Словарь к тексту</h4>
+      <div class="row">
+        <span>вид искусства</span><b>— art form</b>
+        <span>государство</span><b>— state, government</b>
+        <span>лозунг</span><b>— slogan</b>
+        <span>отвечать интересам</span><b>— to serve someone's interests</b>
+        <span>прославление</span><b>— glorification</b>
+        <span>разрешён</span><b>— allowed</b>
+        <span>служить чему?</span><b>— to serve</b>
+        <span>художественная концепция</span><b>— artistic concept</b>
+        <span>художественный метод</span><b>— artistic method, style</b>
+        <span>цензура</span><b>— censorship</b>
+      </div>
+    </div>
+
+    <h4>Часть 1. Рождение соцреализма</h4>
+    <p>
+      Начало 20-го века в России было временем <span class="b2" data-en="innovation, novelty">новаторства</span> и <span class="b2" data-en="experiment">эксперимента</span> в искусстве. В это время получили <span class="b2" data-en="development">развитие</span> такие <span class="b2" data-en="trends, directions">направления</span> в <span class="b2" data-en="painting">живописи</span>, как <span class="b2" data-en="abstract art">абстракционизм</span>, <span class="b2" data-en="suprematism">супрематизм</span>, <span class="b2" data-en="constructivism">конструктивизм</span> и многие другие. В течение нескольких лет после <span class="b2" data-en="revolution">революции</span> 1917 года эти направления продолжали развиваться, но в начале 30-х годов основным <span class="b2" data-en="artistic method">художественным методом</span>, который был <span class="b2" data-en="allowed, permitted">разрешён</span> в искусстве в Советском Союзе, стал социалистический реализм (соцреализм).
+    </p>
+
+    <h4>Часть 2. Концепция</h4>
+    <p>
+      Основная <span class="b2" data-en="artistic concept">художественная концепция</span> соцреализма — это <span class="b2" data-en="glorification">прославление</span> <span class="b2" data-en="ideals">идеалов</span> социализма. Художник своими произведениями должен был <span class="b2" data-en="to serve">служить</span> строительству социалистического общества. <span class="b2" data-en="slogans">Лозунги</span> соцреализма: «Искусство принадлежит народу», «Искусство должно быть понятно народу». Социалистическими были литература, живопись, скульптура, кино, театр, т.е. все виды искусства. Была введена <span class="b2" data-en="censorship">цензура</span>, которая решала, было ли произведение искусства социалистическим, то есть отвечало ли оно интересам <span class="b2" data-en="state, government">государства</span>.
+    </p>
+
+    <h4>Часть 3. Художники</h4>
+    <p>
+      Многие художники, которые до революции 1917 года писали в разных жанрах, стали писать картины в стиле соцреализма. Другие, как например, Шага́л и Мале́вич, <span class="b2" data-en="emigrated">эмигрировали</span>. Ре́пин остался жить в Финляндии. Гончарова и Ларионов не вернулись в Россию из Франции.
+    </p>
+
+    <h4>Художники-соцреалисты</h4>
+    <p>
+      Одним из самых известных художников-соцреалистов был Алекса́ндр Дейне́ка. Основные темы его работ — <span class="b2" data-en="patriotism">патриотизм</span>, прославление <span class="b2" data-en="communist labor">коммунистического труда</span>, изображение <span class="b2" data-en="idealized">идеализированного</span> советского человека. Герой его картин — сильные, молодые, счастливые советские люди. Наиболее известные его картины: «Оборона Петрограда» (1928), «Будущие лётчики» (1938), «Оборона Севастополя» (1942).
+    </p>
+    <p>
+      Одним из самых интересных полотен художника-соцреалиста Юрия Пименова является его картина «Новая Москва» (1937). Городской пейзаж в картине показан через <span class="b2" data-en="perception">восприятие</span> женщины, которая едет по Москве на машине и любуется <span class="b2" data-en="panorama">панорамой</span> <span class="b2" data-en="avenue">проспекта</span>. В то время машин почти не было, а женщины не водили машины, но именно это и делает картину соцреалистической: она написана в стиле реализма, но не показывает реальную жизнь.
+    </p>
+    <p>
+      Ещё одним представителем соцреализма является художник Фёдор Решётников. Он не признавал никакой другой жанр. В 1952 году художник пишет картину «Опять двойка», которая стала одной из самых известных его работ в СССР. В этой картине мальчик приходит домой из школы. Художник изображает переживание мальчика по поводу опять полученной двойки. Он уже обещал маме хорошо учиться и всегда делать домашние задания, но кроме уроков в его мире есть столько интересного… Картина «Опять двойка» по своему <span class="b2" data-en="plot">сюжету</span> очень близка к реальной жизни школьников, и благодаря этому её <span class="b2" data-en="reproductions">репродукции</span> были опубликованы в школьных учебниках, как <span class="b2" data-en="example, model">образец</span> советской <span class="b2" data-en="everyday, genre">бытовой</span> живописи.
+    </p>
+
+    <p class="source">Материал подготовлен на основе информации открытых источников</p>
+  </div>
+</section>
+
+<!-- VOCAB -->
+<section id="vocab">
+  <h2><span class="num">📝</span> Словарь уровня B2</h2>
+  <p style="color:var(--muted); margin-bottom:18px">Нажмите на слово в тексте — оно добавится сюда. Всего <b id="vocabCount">0</b> из ~65 слов.</p>
+  <div id="vocabList" style="display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:10px"></div>
+  <button class="btn ghost" onclick="clearVocab()">🗑 Очистить словарь</button>
+</section>
+
+<!-- EXERCISES -->
+<section id="ex">
+  <h2><span class="num">✏️</span> Упражнения</h2>
+  <div class="progress-bar"><div class="fill" id="progFill"></div></div>
+  <p style="color:var(--muted); font-size:14px; margin-bottom:20px">Выполнено: <b id="progText">0 / 9</b></p>
+
+  <!-- 3-17 -->
+  <div class="ex" data-ex="1">
+    <h3><span class="ex-num">3-17</span> Вопросы по тексту</h3>
+    <p class="desc">Обсудите в классе или запишите свои ответы:</p>
+    <ol>
+      <li>Какие направления в искусстве были в России до революции 1917 года?</li>
+      <li>Когда появился социалистический реализм?</li>
+      <li>Какая главная концепция соцреализма?</li>
+      <li>Как государство решало, что хорошо, а что плохо в искусстве?</li>
+      <li>Какие виды искусства были социалистическими?</li>
+      <li>Кто из известных художников уехал или не вернулся в Россию после 1917 года?</li>
+    </ol>
+    <textarea placeholder="Напишите свои ответы здесь…"></textarea>
+    <button class="btn" onclick="markDone(1)">✓ Отметить как выполненное</button>
+  </div>
+
+  <!-- 3-18 -->
+  <div class="ex" data-ex="2">
+    <h3><span class="ex-num">3-18</span> Перевод лозунгов</h3>
+    <p class="desc">Переведите эти лозунги на английский. Объясните по-русски, как вы их понимаете.</p>
+    <ol>
+      <li>«Искусство принадлежит народу».</li>
+      <li>«Искусство должно быть понятно народу».</li>
+    </ol>
+    <textarea placeholder="Перевод и объяснение…"></textarea>
+    <button class="btn" onclick="markDone(2)">✓ Отметить как выполненное</button>
+  </div>
+
+  <!-- 3-19 -->
+  <div class="ex" data-ex="3">
+    <h3><span class="ex-num">3-19</span> Почему художники эмигрировали?</h3>
+    <p class="desc">Используйте союзы: <b>в связи с тем, что</b> · <b>в результате того, что</b> · <b>вследствие того, что</b> · <b>как следствие</b>.</p>
+    <textarea placeholder="Почему многие известные художники эмигрировали из России после революции 1917 года?"></textarea>
+    <button class="btn" onclick="markDone(3)">✓ Отметить как выполненное</button>
+  </div>
+
+  <!-- 3-20 -->
+  <div class="ex" data-ex="4">
+    <h3><span class="ex-num">3-20</span> Художники-соцреалисты</h3>
+    <p class="desc">Обсудите вопросы:</p>
+    <ol>
+      <li>Что изображали художники-соцреалисты в своих произведениях?</li>
+      <li>Кто был героем картин художников-соцреалистов?</li>
+    </ol>
+    <textarea placeholder="Ваши ответы…"></textarea>
+    <button class="btn" onclick="markDone(4)">✓ Отметить как выполненное</button>
+  </div>
+
+  <!-- 3-22 -->
+  <div class="ex" data-ex="5">
+    <h3><span class="ex-num">3-22</span> Найдите русские эквиваленты</h3>
+    <p class="desc">Найдите в тексте русские эквиваленты для следующих слов:</p>
+    <div class="match">
+      <div class="col">
+        <h5>English</h5>
+        <div>1. communist (adj.)</div>
+        <div>2. idealized</div>
+        <div>3. panorama</div>
+        <div>4. patriotism</div>
+        <div>5. real</div>
+        <div>6. reproduction</div>
+        <div>7. socialist (adj.)</div>
+        <div>8. soviet</div>
+      </div>
+      <div class="col">
+        <h5>Русский</h5>
+        <input type="text" data-ans="коммунистический" placeholder="1.">
+        <input type="text" data-ans="идеализированный" placeholder="2.">
+        <input type="text" data-ans="панорама" placeholder="3.">
+        <input type="text" data-ans="патриотизм" placeholder="4.">
+        <input type="text" data-ans="реальный" placeholder="5.">
+        <input type="text" data-ans="репродукция" placeholder="6.">
+        <input type="text" data-ans="социалистический" placeholder="7.">
+        <input type="text" data-ans="советский" placeholder="8.">
+      </div>
+    </div>
+    <button class="btn" onclick="check322(this)">Проверить</button>
+    <button class="btn ghost" onclick="showAns322(this)">Показать ответы</button>
+  </div>
+
+  <!-- 3-23 -->
+  <div class="ex" data-ex="6">
+    <h3><span class="ex-num">3-23</span> Художник и картина</h3>
+    <p class="desc">Соедините художников с их картинами:</p>
+    <div class="match">
+      <div class="col">
+        <h5>Художник</h5>
+        <div>1. Александр Дейнека</div>
+        <div>2. Фёдор Решётников</div>
+        <div>3. Юрий Пименов</div>
+      </div>
+      <div class="col">
+        <h5>Картина</h5>
+        <select data-ans="1"><option value="">—</option><option value="1">«Новая Москва»</option><option value="2">«Опять двойка»</option><option value="3">«Будущие лётчики»</option></select>
+        <select data-ans="2"><option value="">—</option><option value="1">«Новая Москва»</option><option value="2">«Опять двойка»</option><option value="3">«Будущие лётчики»</option></select>
+        <select data-ans="3"><option value="">—</option><option value="1">«Новая Москва»</option><option value="2">«Опять двойка»</option><option value="3">«Будущие лётчики»</option></select>
+      </div>
+    </div>
+    <button class="btn" onclick="check323(this)">Проверить</button>
+  </div>
+
+  <!-- 3-24 -->
+  <div class="ex" data-ex="7">
+    <h3><span class="ex-num">3-24</span> Тест</h3>
+    <p class="desc">Выберите правильные ответы (может быть несколько):</p>
+
+    <div class="q" data-correct="a,c,d">
+      <div class="qtext">1. Какие основные темы работ Александра Дейнеки?</div>
+      <label><input type="checkbox" value="a"> Идеализированный советский человек.</label>
+      <label><input type="checkbox" value="b"> Исторические события в СССР.</label>
+      <label><input type="checkbox" value="c"> Прославление коммунистического труда.</label>
+      <label><input type="checkbox" value="d"> Патриотизм.</label>
+    </div>
+
+    <div class="q" data-correct="a">
+      <div class="qtext">2. Что изображено на картине «Новая Москва»?</div>
+      <label><input type="radio" name="q2" value="a"> Портрет женщины.</label>
+      <label><input type="radio" name="q2" value="b"> Городской пейзаж.</label>
+      <label><input type="radio" name="q2" value="c"> Индустриальный пейзаж.</label>
+      <label><input type="radio" name="q2" value="d"> Натюрморт.</label>
+    </div>
+
+    <div class="q" data-correct="c">
+      <div class="qtext">3. Почему картина «Новая Москва» относится к соцреализму?</div>
+      <label><input type="radio" name="q3" value="a"> Поскольку картина прославляет жизнь в СССР.</label>
+      <label><input type="radio" name="q3" value="b"> Благодаря тому, что картина прославляет советскую женщину.</label>
+      <label><input type="radio" name="q3" value="c"> Так как картина написана в стиле реализма, но не показывает реальную жизнь.</label>
+      <label><input type="radio" name="q3" value="d"> Поскольку картина показывает новую, советскую Москву.</label>
+    </div>
+
+    <div class="q" data-correct="b">
+      <div class="qtext">4. Кто написал картину «Опять двойка»?</div>
+      <label><input type="radio" name="q4" value="a"> Александр Дейнека.</label>
+      <label><input type="radio" name="q4" value="b"> Фёдор Решётников.</label>
+      <label><input type="radio" name="q4" value="c"> Юрий Пименов.</label>
+      <label><input type="radio" name="q4" value="d"> Марк Шагал.</label>
+    </div>
+
+    <div class="q" data-correct="a,b,c">
+      <div class="qtext">5. Почему картина «Опять двойка» была особенно известна в СССР?</div>
+      <label><input type="checkbox" value="a"> Поскольку по сюжету картина очень близка к реальной жизни школьников.</label>
+      <label><input type="checkbox" value="b"> Благодаря тому, что эта картина была образцом бытовой живописи.</label>
+      <label><input type="checkbox" value="c"> Так как репродукции картины были опубликованы в школьных учебниках.</label>
+      <label><input type="checkbox" value="d"> По причине того, что сюжет картины был всем понятен.</label>
+    </div>
+
+    <button class="btn" onclick="checkQuiz(this)">Проверить</button>
+  </div>
+
+  <!-- 3-25 -->
+  <div class="ex" data-ex="8">
+    <h3><span class="ex-num">3-25</span> Описание картины «Будущие лётчики»</h3>
+    <p class="desc">Прочитайте описание и подчеркните предложения, которые не начинаются с грамматического подлежащего.</p>
+    <div class="text-card" style="padding:22px 26px; font-size:15px">
+      <p>Картина «Будущие лётчики» создана Александром Дейнека в 1938 году. В 30-е годы он часто ездил в Крым. После поездки в Севастополь и появилась эта картина. На переднем плане, спиной к зрителю, сидят три мальчика. На заднем плане море, небо и самолёт. Мальчики смотрят на самолёт и, возможно, мечтают стать лётчиками. В то время Дейнека увлекался авиацией и назвал картину «Будущие лётчики». Главное содержание этой картины — счастливое будущее, которое ждало всех людей того времени. Каждый советский человек в это верил.</p>
+    </div>
+    <textarea placeholder="Выпишите предложения без подлежащего в начале…"></textarea>
+    <button class="btn" onclick="markDone(8)">✓ Отметить как выполненное</button>
+  </div>
+
+  <!-- 3-21 -->
+  <div class="ex" data-ex="9">
+    <h3><span class="ex-num">3-21</span> Проверка гипотез</h3>
+    <p class="desc">Сравните ваши ответы в упражнении 3-20 с информацией в тексте. Что совпало? Что удивило?</p>
+    <textarea placeholder="Мои наблюдения…"></textarea>
+    <button class="btn" onclick="markDone(9)">✓ Отметить как выполненное</button>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section id="final">
+  <h2><span class="num">🏆</span> Итог</h2>
+  <div style="text-align:center; padding:40px 20px">
+    <div id="finalMsg" style="color:var(--muted); font-size:16px; margin-bottom:24px">
+      Выполните все 9 упражнений — и получите штамп «ПРИНЯТО!»
+    </div>
+    <div id="finalStamp" style="display:none">
+      <div class="stamp">✓ ПРИНЯТО!</div>
+      <p style="margin-top:20px; color:var(--muted)">Отличная работа! Вы разобрались в теме соцреализма.</p>
+    </div>
+    <button class="btn ghost" onclick="resetAll()" style="margin-top:20px">🔄 Сбросить прогресс</button>
+  </div>
+</section>
+
+<footer>
+  © Читаем по-русски · B2 · Искусство 20 и 21 века
+</footer>
+
+<script>
+// Vocabulary on click
+const vocabList = document.getElementById('vocabList');
+const vocabCount = document.getElementById('vocabCount');
+const vocabSet = new Set();
+
+document.querySelectorAll('.b2').forEach(el=>{
+  el.addEventListener('click', ()=>{
+    const word = el.textContent.trim();
+    const en = el.dataset.en;
+    if(vocabSet.has(word)) return;
+    vocabSet.add(word);
+    const card = document.createElement('div');
+    card.style.cssText='background:rgba(255,255,255,.06); padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,.1)';
+    card.innerHTML=`<b style="color:var(--amber)">${word}</b><br><span style="color:var(--muted); font-size:13px">${en}</span>`;
+    vocabList.appendChild(card);
+    vocabCount.textContent = vocabSet.size;
+  });
+});
+
+function clearVocab(){
+  vocabList.innerHTML=''; vocabSet.clear(); vocabCount.textContent='0';
+}
+
+// Progress
+const done = new Set();
+function markDone(n){
+  done.add(n); updateProgress();
+}
+function updateProgress(){
+  const total=9;
+  const pct = (done.size/total)*100;
+  document.getElementById('progFill').style.width = pct+'%';
+  document.getElementById('progText').textContent = done.size+' / '+total;
+  if(done.size===total){
+    document.getElementById('finalMsg').style.display='none';
+    document.getElementById('finalStamp').style.display='block';
+  }
+}
+function resetAll(){
+  done.clear(); updateProgress();
+  document.querySelectorAll('textarea, input[type=text]').forEach(e=>e.value='');
+  document.querySelectorAll('input[type=radio], input[type=checkbox]').forEach(e=>e.checked=false);
+  document.querySelectorAll('select').forEach(e=>e.selectedIndex=0);
+  document.querySelectorAll('.q').forEach(e=>{e.classList.remove('correct','wrong')});
+  document.getElementById('finalMsg').style.display='block';
+  document.getElementById('finalStamp').style.display='none';
+}
+
+// 3-22 check
+function check322(btn){
+  const ex = btn.closest('.ex');
+  let ok=0, total=0;
+  ex.querySelectorAll('input[type=text]').forEach(inp=>{
+    total++;
+    const ans = inp.dataset.ans.toLowerCase();
+    const val = inp.value.toLowerCase().trim();
+    if(val.includes(ans) || ans.includes(val)){
+      inp.style.borderColor='var(--green)'; ok++;
+    } else {
+      inp.style.borderColor='var(--red)';
+    }
+  });
+  if(ok===total) markDone(5);
+}
+function showAns322(btn){
+  const ex = btn.closest('.ex');
+  ex.querySelectorAll('input[type=text]').forEach(inp=>{
+    inp.value = inp.dataset.ans;
+    inp.style.borderColor='var(--green)';
+  });
+  markDone(5);
+}
+
+// 3-23 check
+function check323(btn){
+  const ex = btn.closest('.ex');
+  let ok=0, total=0;
+  ex.querySelectorAll('select').forEach(s=>{
+    total++;
+    if(s.value === s.dataset.ans){
+      s.style.borderColor='var(--green)'; ok++;
+    } else {
+      s.style.borderColor='var(--red)';
+    }
+  });
+  if(ok===total) markDone(6);
+}
+
+// 3-24 quiz
+function checkQuiz(btn){
+  const ex = btn.closest('.ex');
+  let ok=0, total=0;
+  ex.querySelectorAll('.q').forEach(q=>{
+    total++;
+    const correct = q.dataset.correct.split(',');
+    const picked = [...q.querySelectorAll('input:checked')].map(i=>i.value);
+    const isRight = correct.length===picked.length && correct.every(c=>picked.includes(c));
+    q.classList.remove('correct','wrong');
+    q.classList.add(isRight?'correct':'wrong');
+    q.querySelectorAll('label').forEach(l=>{
+      l.classList.remove('right','wrong-pick');
+      const inp = l.querySelector('input');
+      if(correct.includes(inp.value)) l.classList.add('right');
+      if(inp.checked && !correct.includes(inp.value)) l.classList.add('wrong-pick');
+    });
+    if(isRight) ok++;
+  });
+  if(ok===total) markDone(7);
+}
+
+// Nav active
+document.querySelectorAll('nav.top a').forEach(a=>{
+  a.addEventListener('click', ()=>{
+    document.querySelectorAll('nav.top a').forEach(x=>x.classList.remove('active'));
+    a.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
